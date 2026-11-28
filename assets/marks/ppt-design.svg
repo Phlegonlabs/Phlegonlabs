@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Powerpoint Fancy Design">
+  <rect x="1" y="1" width="46" height="46" rx="11" fill="#0E131B" stroke="#242C37" stroke-width="1.4"/>
+  <rect x="8" y="12" width="32" height="22" rx="4" fill="#161D28" stroke="#303B4C" stroke-width="1.2"/>
+  <rect x="12" y="16" width="13" height="3.2" rx="1.6" fill="#E52B1A"/>
+  <rect x="12" y="21.5" width="10" height="2" rx="1" fill="#8B949E"/>
+  <rect x="12" y="25.5" width="7" height="2" rx="1" fill="#4B5563"/>
+  <rect x="27" y="16" width="9" height="13" rx="2" fill="#202A38"/>
+  <rect x="29" y="23" width="2" height="4" rx="0.8" fill="#E52B1A">
+    <animate attributeName="height" values="4;7;4" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="23;20;23" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="32.5" y="19" width="2" height="8" rx="0.8" fill="#F7F8FA">
+    <animate attributeName="height" values="8;5;8" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="19;22;19" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(38, 11.4)">
+    <path d="M0 -4.4 L1.2 -1.2 L4.4 0 L1.2 1.2 L0 4.4 L-1.2 1.2 L-4.4 0 L-1.2 -1.2 Z" fill="#F59E0B">
+      <animateTransform attributeName="transform" type="scale" values="1;1.22;1" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.55;1" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <line x1="20" y1="37" x2="28" y2="37" stroke="#6E7681" stroke-width="2" stroke-linecap="round"/>
+</svg>
