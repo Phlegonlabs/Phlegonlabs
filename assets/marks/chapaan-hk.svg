@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Chapaan HK">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Chapaan HK">
   <rect x="1" y="1" width="62" height="62" rx="14" fill="#0E131B" stroke="#242C37" stroke-width="1.5"/>
   <g transform="translate(7.5, 7.5) scale(0.0245)">
     <path fill="#1FA97A" d="M 1083.25 55.21 A 970.6 970.6 0 0 1 1457.08 155.38 L 1370.87 328.28 A 777.4 777.4 0 0 0 1071.46 248.05 Z"/>
