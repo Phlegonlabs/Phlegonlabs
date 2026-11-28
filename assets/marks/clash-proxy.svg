@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Clash Verge Setting">
+  <rect x="1" y="1" width="46" height="46" rx="11" fill="#0E131B" stroke="#242C37" stroke-width="1.4"/>
+  <path d="M9 24 H19 C23 24 24 15 29 15 H38" fill="none" stroke="#E52B1A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M19 24 C23 24 24 33 29 33 H38" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="9.5" cy="24" r="3" fill="#F7F8FA"/>
+  <circle cx="38" cy="15" r="3" fill="#E52B1A"/>
+  <circle cx="38" cy="33" r="3" fill="#38BDF8"/>
+  <circle r="2.6" fill="#FFFFFF">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M9 24 H19 C23 24 24 15 29 15 H38"/>
+  </circle>
+  <circle r="2.2" fill="#7DD3FC">
+    <animateMotion dur="2.6s" begin="0.8s" repeatCount="indefinite" path="M9 24 H19 C23 24 24 33 29 33 H38"/>
+  </circle>
+</svg>
