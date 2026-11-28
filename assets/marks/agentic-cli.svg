@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Agentic Commons CLI">
+  <rect x="1" y="1" width="46" height="46" rx="11" fill="#0E131B" stroke="#242C37" stroke-width="1.4"/>
+  <path d="M11 16 L16 20.5 L11 25" fill="none" stroke="#E52B1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="21" y="24" width="4" height="12" rx="1.5" fill="#39D353">
+    <animate attributeName="height" values="12;19;12" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="24;17;24" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="27.5" y="18" width="4" height="18" rx="1.5" fill="#F7F8FA">
+    <animate attributeName="height" values="18;11;18" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="18;25;18" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="34" y="13" width="4" height="23" rx="1.5" fill="#E52B1A">
+    <animate attributeName="height" values="23;15;23" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="13;21;13" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="13.5" cy="34" r="2.2" fill="#39D353">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
