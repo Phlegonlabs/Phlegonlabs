@@ -1,4 +1,4 @@
-<a href="https://phlegonlabs.xyz"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/header.svg?v=3" width="100%" alt="Jacky — AI-native developer, solo founder @ Phlegon Labs" /></a>
+<a href="https://phlegonlabs.xyz"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/header.svg?v=4" width="100%" alt="Jacky @ Phlegon Labs — consumer apps and tooling for AI coding agents" /></a>
 
 Hi, I'm **Jacky** — an AI-native developer and solo founder in Hong Kong, running **[Phlegon Labs](https://phlegonlabs.xyz)**. I build consumer web and iOS apps, plus skills, harnesses and tooling for AI coding agents. Small scope, fast shipping, software that stays easy to understand.
 
