@@ -7,13 +7,13 @@ Hi, I'm **Jacky** — an AI-native developer and solo founder in Hong Kong, runn
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://jolvex.xyz/en/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/jolvex.svg?v=2" width="56" height="105" align="left" alt="Jolvex" /></a>
+      <a href="https://jolvex.xyz/en/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/jolvex.svg?v=3" width="56" align="left" alt="Jolvex" /></a>
       <b><a href="https://jolvex.xyz/en/">Jolvex</a></b><br />
       Hong Kong financial product comparison — cards, loans, bank accounts and insurance.<br />
       <a href="https://jolvex.xyz/en/">jolvex.xyz</a> · <a href="https://jolvex.xyz/">繁中</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://chapaanhk.app/en/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/chapaan-hk.svg?v=2" width="56" height="105" align="left" alt="Chapaan HK" /></a>
+      <a href="https://chapaanhk.app/en/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/chapaan-hk.svg?v=3" width="56" align="left" alt="Chapaan HK" /></a>
       <b><a href="https://chapaanhk.app/en/">Chapaan HK 泊好車</a></b><br />
       Hong Kong parking app for iOS — nearby carparks, meter vacancies and reminders.<br />
       <a href="https://chapaanhk.app/en/">chapaanhk.app</a> · <a href="https://apps.apple.com/hk/app/id6809161708">App Store</a>
@@ -22,13 +22,13 @@ Hi, I'm **Jacky** — an AI-native developer and solo founder in Hong Kong, runn
   <tr></tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://agenticcommons.xyz/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/agentic-commons.svg?v=2" width="56" height="105" align="left" alt="Agentic Commons" /></a>
+      <a href="https://agenticcommons.xyz/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/agentic-commons.svg?v=3" width="56" align="left" alt="Agentic Commons" /></a>
       <b><a href="https://agenticcommons.xyz/">Agentic Commons</a></b><br />
       Bilingual (EN / 繁中) publication on AI agents, coding tools and the software industry.<br />
       <a href="https://agenticcommons.xyz/">agenticcommons.xyz</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Phlegonlabs/worker-manager"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/workers-manager.svg?v=2" width="56" height="105" align="left" alt="Worker Manager" /></a>
+      <a href="https://github.com/Phlegonlabs/worker-manager"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/workers-manager.svg?v=3" width="56" align="left" alt="Worker Manager" /></a>
       <b><a href="https://github.com/Phlegonlabs/worker-manager">Worker Manager</a></b><br />
       Windows tray app for switching Cloudflare Wrangler OAuth profiles safely.<br />
       <a href="https://github.com/Phlegonlabs/worker-manager/releases"><img src="https://img.shields.io/github/v/release/Phlegonlabs/worker-manager?include_prereleases&style=flat-square&color=F48120&labelColor=1F2630" alt="Latest release" /></a>
@@ -42,7 +42,7 @@ Hi, I'm **Jacky** — an AI-native developer and solo founder in Hong Kong, runn
 <table>
   <tr>
     <td>
-      <a href="https://github.com/Phlegonlabs/Powerpoint-fancy-design"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/ppt-design.svg" width="44" height="44" align="left" alt="" /></a>
+      <a href="https://github.com/Phlegonlabs/Powerpoint-fancy-design"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/ppt-design.svg" width="44" align="left" alt="" /></a>
       <a href="https://github.com/Phlegonlabs/Powerpoint-fancy-design/stargazers"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs/Powerpoint-fancy-design?style=flat-square&logo=github&color=E52B1A&labelColor=1F2630" alt="Stars" /></a>
       <b><a href="https://github.com/Phlegonlabs/Powerpoint-fancy-design">Powerpoint-fancy-design</a></b><br />
       Presentation-design skill for Claude Code and Codex — turns structured Markdown into styled 1600×900 HTML slides, PNG renders and exportable PPTX decks.
@@ -51,7 +51,7 @@ Hi, I'm **Jacky** — an AI-native developer and solo founder in Hong Kong, runn
   <tr></tr>
   <tr>
     <td>
-      <a href="https://github.com/Phlegonlabs/agentic-commons"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/agentic-cli.svg" width="44" height="44" align="left" alt="" /></a>
+      <a href="https://github.com/Phlegonlabs/agentic-commons"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/agentic-cli.svg" width="44" align="left" alt="" /></a>
       <a href="https://github.com/Phlegonlabs/agentic-commons/stargazers"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs/agentic-commons?style=flat-square&logo=github&color=E52B1A&labelColor=1F2630" alt="Stars" /></a>
       <a href="https://www.npmjs.com/package/agentic-commons"><img align="right" src="https://img.shields.io/npm/v/agentic-commons?style=flat-square&logo=npm&color=2D3643&labelColor=1F2630" alt="npm version" /></a>
       <b><a href="https://github.com/Phlegonlabs/agentic-commons">agentic-commons</a></b><br />
@@ -61,7 +61,7 @@ Hi, I'm **Jacky** — an AI-native developer and solo founder in Hong Kong, runn
   <tr></tr>
   <tr>
     <td>
-      <a href="https://github.com/Phlegonlabs/clash-verge-setting"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/clash-proxy.svg" width="44" height="44" align="left" alt="" /></a>
+      <a href="https://github.com/Phlegonlabs/clash-verge-setting"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/clash-proxy.svg" width="44" align="left" alt="" /></a>
       <a href="https://github.com/Phlegonlabs/clash-verge-setting/stargazers"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs/clash-verge-setting?style=flat-square&logo=github&color=E52B1A&labelColor=1F2630" alt="Stars" /></a>
       <b><a href="https://github.com/Phlegonlabs/clash-verge-setting">clash-verge-setting</a></b><br />
       Mihomo (Clash.Meta) config template for split-tunnelling AI services through a residential proxy.

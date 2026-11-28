@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Agentic Commons">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="120" viewBox="0 0 64 120" role="img" aria-label="Agentic Commons">
   <defs>
     <clipPath id="acTile">
       <rect x="1" y="1" width="62" height="62" rx="14"/>
