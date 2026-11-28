@@ -1,58 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="736" height="200" viewBox="0 0 736 200" role="img" aria-label="Terminal: whoami — Jacky, solo founder @ Phlegon Labs">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="216" viewBox="0 0 820 216" role="img" aria-label="Jacky — solo founder @ Phlegon Labs">
   <defs>
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="735" height="199" rx="10"/>
+      <rect x="0.5" y="0.5" width="819" height="215" rx="12"/>
     </clipPath>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1C2330"/>
+    </pattern>
+    <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E52B1A" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#E52B1A" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="c1">
-      <rect x="24" y="56" width="0" height="26">
+      <rect x="24" y="60" width="0" height="26">
         <animate attributeName="width" calcMode="discrete" dur="8s" repeatCount="indefinite"
                  values="0;9;18;27;36;45;54;63;72;72"
                  keyTimes="0;0.02;0.04;0.06;0.08;0.10;0.12;0.14;0.16;1"/>
       </rect>
     </clipPath>
     <clipPath id="c3">
-      <rect x="24" y="114" width="0" height="26">
+      <rect x="24" y="120" width="0" height="26">
         <animate attributeName="width" calcMode="discrete" dur="8s" repeatCount="indefinite"
-                 values="0;0;9;18;27;36;45;54;63;72;81;90;90"
-                 keyTimes="0;0.20;0.22;0.24;0.26;0.28;0.30;0.32;0.34;0.36;0.38;0.40;1"/>
+                 values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;117"
+                 keyTimes="0;0.20;0.22;0.24;0.26;0.28;0.30;0.32;0.34;0.36;0.38;0.40;0.42;0.44;0.46;1"/>
       </rect>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect x="0.5" y="0.5" width="735" height="199" rx="10" fill="#080B0F"/>
-    <rect x="0" y="0" width="736" height="3" fill="#E52B1A"/>
-    <line x1="1" y1="42" x2="735" y2="42" stroke="#1E2530"/>
+    <rect x="0.5" y="0.5" width="819" height="215" rx="12" fill="#080B0F"/>
+    <rect x="0" y="44" width="820" height="172" fill="url(#dotGrid)"/>
+    <circle cx="695" cy="130" r="95" fill="url(#redGlow)"/>
+    <rect x="0" y="0" width="820" height="3" fill="#E52B1A"/>
+    <line x1="1" y1="44" x2="819" y2="44" stroke="#1E2530"/>
+    <line x1="576" y1="44" x2="576" y2="215" stroke="#1A212C" stroke-dasharray="3 4"/>
   </g>
-  <rect x="0.5" y="0.5" width="735" height="199" rx="10" fill="none" stroke="#242C37"/>
+  <rect x="0.5" y="0.5" width="819" height="215" rx="12" fill="none" stroke="#242C37"/>
 
-  <circle cx="22" cy="22" r="5.5" fill="#E52B1A"/>
-  <circle cx="40" cy="22" r="5.5" fill="#2D3643"/>
-  <circle cx="58" cy="22" r="5.5" fill="#2D3643"/>
-  <text x="368" y="27" text-anchor="middle" fill="#8B949E" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">jacky@phlegonlabs.xyz: ~</text>
+  <!-- Top bar -->
+  <circle cx="22" cy="23" r="5.5" fill="#E52B1A"/>
+  <circle cx="40" cy="23" r="5.5" fill="#2D3643"/>
+  <circle cx="58" cy="23" r="5.5" fill="#2D3643"/>
+  <text x="300" y="28" text-anchor="middle" fill="#8B949E" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">jacky@phlegonlabs.xyz: ~</text>
 
-  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
-    <text x="24" y="76" fill="#E52B1A" clip-path="url(#c1)" textLength="72" lengthAdjust="spacingAndGlyphs">$ whoami</text>
+  <!-- Live pill top-right -->
+  <rect x="676" y="13" width="124" height="20" rx="10" fill="#121821" stroke="#242C37"/>
+  <circle cx="690" cy="23" r="3.5" fill="#E52B1A">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="701" y="27" fill="#C9D1D9" font-size="10.5" font-weight="600" letter-spacing="0.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">HONG KONG · HK</text>
 
-    <text x="40" y="105" fill="#F7F8FA" opacity="0">
+  <!-- Left terminal content -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15">
+    <text x="24" y="80" fill="#E52B1A" clip-path="url(#c1)" textLength="72" lengthAdjust="spacingAndGlyphs">$ whoami</text>
+
+    <text x="40" y="109" fill="#F7F8FA" opacity="0">
       Jacky &#183; AI-native developer &#183; solo founder @ Phlegon Labs
       <animate attributeName="opacity" calcMode="discrete" dur="8s" repeatCount="indefinite" values="0;1" keyTimes="0;0.17"/>
     </text>
 
-    <text x="24" y="134" fill="#E52B1A" clip-path="url(#c3)" textLength="90" lengthAdjust="spacingAndGlyphs">$ building</text>
+    <text x="24" y="140" fill="#E52B1A" clip-path="url(#c3)" textLength="117" lengthAdjust="spacingAndGlyphs">$ ship --live</text>
 
-    <text x="40" y="163" fill="#F7F8FA" textLength="513" lengthAdjust="spacingAndGlyphs" opacity="0">
-      consumer apps &amp; AI coding agent tooling &#183; phlegonlabs.xyz
-      <animate attributeName="opacity" calcMode="discrete" dur="8s" repeatCount="indefinite" values="0;1" keyTimes="0;0.42"/>
+    <text x="40" y="169" fill="#F7F8FA" textLength="477" lengthAdjust="spacingAndGlyphs" opacity="0">
+      Jolvex &#183; Chapaan HK &#183; Agentic Commons &#183; Agent Tooling
+      <animate attributeName="opacity" calcMode="discrete" dur="8s" repeatCount="indefinite" values="0;1" keyTimes="0;0.48"/>
     </text>
 
-    <rect x="24" y="63" width="9" height="17" fill="#E52B1A">
+    <rect x="24" y="67" width="9" height="17" fill="#E52B1A">
       <animate attributeName="x" calcMode="discrete" dur="8s" repeatCount="indefinite"
-               values="24;33;42;51;60;69;78;87;96;24;33;42;51;60;69;78;87;96;105;114;561;561"
-               keyTimes="0;0.02;0.04;0.06;0.08;0.10;0.12;0.14;0.16;0.20;0.22;0.24;0.26;0.28;0.30;0.32;0.34;0.36;0.38;0.40;0.42;1"/>
+               values="24;33;42;51;60;69;78;87;96;24;33;42;51;60;69;78;87;96;105;114;123;132;141;525;525"
+               keyTimes="0;0.02;0.04;0.06;0.08;0.10;0.12;0.14;0.16;0.20;0.22;0.24;0.26;0.28;0.30;0.32;0.34;0.36;0.38;0.40;0.42;0.44;0.46;0.48;1"/>
       <animate attributeName="y" calcMode="discrete" dur="8s" repeatCount="indefinite"
-               values="63;121;150" keyTimes="0;0.20;0.42"/>
+               values="67;127;156" keyTimes="0;0.20;0.48"/>
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
   </g>
+
+  <!-- Right modular emblem & orbiting signal telemetry -->
+  <g transform="translate(698, 128)">
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#1E2530" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#263040" stroke-width="1"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      <circle cx="42" cy="0" r="3.5" fill="#E52B1A"/>
+      <circle cx="42" cy="0" r="7" fill="#E52B1A" opacity="0.28"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="180" to="-180" dur="11s" repeatCount="indefinite"/>
+      <circle cx="56" cy="0" r="2.5" fill="#F7F8FA" opacity="0.8"/>
+    </g>
+
+    <!-- 4-Module Phlegon geometric core -->
+    <g transform="translate(-22, -22)">
+      <rect x="0" y="0" width="20" height="20" rx="5" fill="#E52B1A">
+        <animate attributeName="opacity" values="1;0.78;1" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="24" y="0" width="20" height="20" rx="5" fill="#F7F8FA"/>
+      <rect x="0" y="24" width="20" height="20" rx="5" fill="#F7F8FA"/>
+      <rect x="24" y="24" width="20" height="20" rx="5" fill="#E52B1A">
+        <animate attributeName="opacity" values="0.78;1;0.78" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <polygon points="22,12 32,22 22,32 12,22" fill="#080B0F"/>
+      <circle cx="22" cy="22" r="3.2" fill="#E52B1A">
+        <animate attributeName="r" values="2.6;3.8;2.6" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <text x="698" y="201" text-anchor="middle" fill="#8B949E" font-size="10" letter-spacing="2.2" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">PHLEGON LABS</text>
 </svg>
