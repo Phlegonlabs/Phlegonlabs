@@ -4,58 +4,43 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:39d353,100:F85149&height=2" width="100%" alt="" />
+Hi, I'm **Jacky** — an AI-native developer and solo founder based in Hong Kong, running **[Phlegon Labs](https://phlegonlabs.xyz)**.
 
-I'm an AI-native developer and solo founder based in Hong Kong. I build **skills, harnesses, and tooling for AI coding agents** — Claude Code, Codex, Z.ai, DeepSeek, and Kimi are my daily drivers, and my repos are mostly things that make them (and me) ship faster.
+I build consumer web & iOS apps alongside **skills, harnesses, and developer tooling for AI coding agents** (Claude Code, Codex, and multi-agent workflows). I care about small scope, fast shipping, and software that stays easy to understand.
 
-I care about small teams, fast shipping, and software that stays easy to understand.
+---
 
-## What I'm building
+## Products @ [Phlegon Labs](https://phlegonlabs.xyz/products/)
 
-- 🎨 **[Powerpoint-fancy-design](https://github.com/Phlegonlabs/Powerpoint-fancy-design)** [![Stars](https://img.shields.io/github/stars/Phlegonlabs/Powerpoint-fancy-design?style=flat-square&color=39d353)](https://github.com/Phlegonlabs/Powerpoint-fancy-design/stargazers) — presentation-design skill for Claude Code and Codex. Turns page-structured Markdown into styled 1600×900 HTML slides, PNG renders, and exportable PPTX decks.
-- 🚀 **[product-delivery-harness](https://github.com/Phlegonlabs/product-delivery-harness)** [![Last Commit](https://img.shields.io/github/last-commit/Phlegonlabs/product-delivery-harness?style=flat-square&color=F85149)](https://github.com/Phlegonlabs/product-delivery-harness/commits) — PRD, design, and PLAN/RUN graph orchestration for any coding agent, with runtime re-orchestration and project-level skill bindings.
-- 🔍 **[agentic-commons](https://github.com/Phlegonlabs/agentic-commons)** — privacy-first AI usage analytics across 6+ coding tools. Local-first: your prompts never leave your machine.
+| Product | What it does | Links |
+|---|---|---|
+| **[Jolvex](https://jolvex.xyz/en/)** | Hong Kong financial product comparison platform — structured data across credit cards, loans, bank accounts, and insurance. | [Website](https://jolvex.xyz/en/) · [繁中](https://jolvex.xyz/) |
+| **[Chapaan HK (泊好車)](https://chapaanhk.app/en/)** | Hong Kong parking & road-info iOS app — nearby carparks, meter vacancies, and parking reminders. | [Website](https://chapaanhk.app/en/) · [App Store](https://apps.apple.com/hk/app/id6809161708) |
+| **[Agentic Commons](https://agenticcommons.xyz/)** | Bilingual (EN / 繁中) publication covering AI agents, coding tools, and software industry shifts. | [Website](https://agenticcommons.xyz/) |
+| **[Worker Manager](https://github.com/Phlegonlabs/worker-manager)** | Windows system-tray utility for switching Cloudflare Wrangler OAuth profiles safely. | [Releases](https://github.com/Phlegonlabs/worker-manager/releases) |
 
-## Tech stack
+---
 
-<div align="center">
+## Open Source & Agent Tooling
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-181717?style=flat-square&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-1A1A1A?style=flat-square&logo=bun&logoColor=FBF0DF)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+- **[Powerpoint-fancy-design](https://github.com/Phlegonlabs/Powerpoint-fancy-design)** [![Stars](https://img.shields.io/github/stars/Phlegonlabs/Powerpoint-fancy-design?style=flat-square&color=E52B1A)](https://github.com/Phlegonlabs/Powerpoint-fancy-design/stargazers) — Presentation-design skill for Claude Code and Codex. Turns structured Markdown into styled 1600×900 HTML slides, PNG renders, and exportable PPTX decks.
+- **[worker-manager](https://github.com/Phlegonlabs/worker-manager)** — Independent Windows tray app for switching local Wrangler CLI OAuth profiles with `wrangler whoami` verification.
+- **[agentic-commons (CLI)](https://github.com/Phlegonlabs/agentic-commons)** — Local-first, privacy-first AI token usage analytics across 6+ coding tools.
+- **[clash-verge-setting](https://github.com/Phlegonlabs/clash-verge-setting)** — Mihomo (Clash.Meta) config template for split-tunneling AI services.
 
-<br/>
+> Also building an internal multi-agent delivery harness (`PRD → design → PLAN/RUN` orchestration) for shipping Phlegon Labs projects faster.
 
-[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.com/product/claude-code)
-[![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)](https://developers.openai.com/codex)
-[![Z.ai](https://img.shields.io/badge/Z.ai-39d353?style=for-the-badge)](https://z.ai)
-[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com)
-[![Kimi](https://img.shields.io/badge/Kimi-5D5FEF?style=for-the-badge&logo=kimi&logoColor=white)](https://www.kimi.com)
+---
 
-</div>
+## Stack
 
-## Contact
+**Build:** TypeScript · Python · React · Astro · Next.js · Tailwind CSS · Expo / React Native · Bun · Node.js · Cloudflare Workers & D1  
+**Daily AI Drivers:** Claude Code · Codex · DeepSeek · Kimi · Z.ai
 
-<div align="center">
+---
 
-[![X](https://img.shields.io/badge/-@Jackyyyso-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://x.com/Jackyyyso)
-[![LinkedIn](https://img.shields.io/badge/-jackyyyso-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jackyyyso)
-[![YouTube](https://img.shields.io/badge/-@jackyyyso-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@jackyyyso)
-[![Email](https://img.shields.io/badge/-jackyyyso@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jackyyyso@gmail.com)
-[![Website](https://img.shields.io/badge/-jackyyyso.com-39d353?style=flat-square&logo=safari&logoColor=white)](https://jackyyyso.com)
+## Connect
 
-</div>
+[Phlegon Labs](https://phlegonlabs.xyz) · [All Products](https://phlegonlabs.xyz/products/) · [X (@Jackyyyso)](https://x.com/Jackyyyso) · [Threads (@jackyyyso)](https://www.threads.net/@jackyyyso) · [YouTube](https://www.youtube.com/@jackyyyso) · [LinkedIn](https://linkedin.com/in/jackyyyso) · [hello@phlegonlabs.xyz](mailto:hello@phlegonlabs.xyz)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F85149,100:39d353&height=2" width="100%" alt="" />
-
-<div align="center">
-
-<sub>Made with ❤️ in Hong Kong</sub>
-
-</div>
+<sub>Built in Hong Kong · © <a href="https://phlegonlabs.xyz">Phlegon Labs</a></sub>
