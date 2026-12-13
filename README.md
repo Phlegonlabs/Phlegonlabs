@@ -1,72 +1,49 @@
-<a href="https://phlegonlabs.xyz"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/header.svg?v=5" width="100%" alt="Jacky, Phlegon Labs. One-person lab in Hong Kong." /></a>
+# <img src="assets/marks/phlegon.svg" align="absmiddle" width="32" alt="" /> Phlegon Labs
 
-I'm Jacky. I run [Phlegon Labs](https://phlegonlabs.xyz) on my own from Hong Kong: consumer web and iOS apps, plus tools for working with AI coding agents like Claude Code and Codex. I'm also building an internal multi-agent harness for delivering these projects.
+I’m Jacky, a solo founder in Hong Kong. I build apps for finding parking and comparing bank offers, plus tools for developers and online shops.
 
-## Products <a href="https://phlegonlabs.xyz/products/"><img align="right" src="https://img.shields.io/badge/phlegonlabs.xyz-products-E52B1A?style=flat-square&labelColor=1F2630" alt="All products on phlegonlabs.xyz" /></a>
+## Apps and websites
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jolvex.xyz/en/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/jolvex.svg?v=3" width="56" align="left" alt="Jolvex" /></a>
-      <b><a href="https://jolvex.xyz/en/">Jolvex</a></b><br />
-      Compares Hong Kong credit cards, loans, bank accounts and insurance side by side.<br />
-      <a href="https://jolvex.xyz/en/">jolvex.xyz</a> · <a href="https://jolvex.xyz/">繁中</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://chapaanhk.app/en/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/chapaan-hk.svg?v=3" width="56" align="left" alt="Chapaan HK" /></a>
-      <b><a href="https://chapaanhk.app/en/">Chapaan HK 泊好車</a></b><br />
-      iOS app for parking in Hong Kong: nearby carparks, free meters and parking reminders.<br />
-      <a href="https://chapaanhk.app/en/">chapaanhk.app</a> · <a href="https://apps.apple.com/hk/app/id6809161708">App Store</a>
-    </td>
-  </tr>
-  <tr></tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://agenticcommons.xyz/"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/agentic-commons.svg?v=3" width="56" align="left" alt="Agentic Commons" /></a>
-      <b><a href="https://agenticcommons.xyz/">Agentic Commons</a></b><br />
-      Articles on AI agents, coding tools and the software industry, in English and 繁體中文.<br />
-      <a href="https://agenticcommons.xyz/">agenticcommons.xyz</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Phlegonlabs/worker-manager"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/workers-manager.svg?v=3" width="56" align="left" alt="Worker Manager" /></a>
-      <b><a href="https://github.com/Phlegonlabs/worker-manager">Worker Manager</a></b><br />
-      Windows tray app that switches between Cloudflare Wrangler logins.<br />
-      <a href="https://github.com/Phlegonlabs/worker-manager/releases"><img src="https://img.shields.io/github/v/release/Phlegonlabs/worker-manager?include_prereleases&style=flat-square&color=F48120&labelColor=1F2630" alt="Latest release" /></a>
-      <a href="https://github.com/Phlegonlabs/worker-manager/stargazers"><img src="https://img.shields.io/github/stars/Phlegonlabs/worker-manager?style=flat-square&logo=github&color=E52B1A&labelColor=1F2630" alt="Stars" /></a>
-    </td>
-  </tr>
-</table>
+<img src="assets/marks/chapaan-hk.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Chapaan HK 泊好車](https://chapaanhk.app/en/)** · [App Store](https://apps.apple.com/hk/app/id6809161708)<br>
+Find car parks, metered spaces and EV chargers on one map of Hong Kong.
 
-## Open Source <a href="https://github.com/Phlegonlabs?tab=repositories"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs?affiliations=OWNER&style=flat-square&logo=github&label=total%20stars&color=E52B1A&labelColor=1F2630" alt="Total GitHub stars" /></a>
+<img src="assets/marks/touco.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Touco](https://touco.xyz/en/)**<br>
+Compare Hong Kong credit cards, time deposits and brokerage offers side by side.
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/Phlegonlabs/Powerpoint-fancy-design"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/ppt-design.svg" width="44" align="left" alt="" /></a>
-      <a href="https://github.com/Phlegonlabs/Powerpoint-fancy-design/stargazers"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs/Powerpoint-fancy-design?style=flat-square&logo=github&color=E52B1A&labelColor=1F2630" alt="Stars" /></a>
-      <b><a href="https://github.com/Phlegonlabs/Powerpoint-fancy-design">Powerpoint-fancy-design</a></b><br />
-      Skill for Claude Code and Codex that turns page-structured Markdown into styled 1600×900 HTML slides, PNG renders and PPTX decks.
-    </td>
-  </tr>
-  <tr></tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Phlegonlabs/agentic-commons"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/agentic-cli.svg" width="44" align="left" alt="" /></a>
-      <a href="https://github.com/Phlegonlabs/agentic-commons/stargazers"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs/agentic-commons?style=flat-square&logo=github&color=E52B1A&labelColor=1F2630" alt="Stars" /></a>
-      <a href="https://www.npmjs.com/package/agentic-commons"><img align="right" src="https://img.shields.io/npm/v/agentic-commons?style=flat-square&logo=npm&color=2D3643&labelColor=1F2630" alt="npm version" /></a>
-      <b><a href="https://github.com/Phlegonlabs/agentic-commons">agentic-commons</a></b><br />
-      Usage stats for 6+ AI coding tools, computed locally. Your prompts never leave your machine.
-    </td>
-  </tr>
-  <tr></tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Phlegonlabs/clash-verge-setting"><img src="https://raw.githubusercontent.com/Phlegonlabs/Phlegonlabs/master/assets/marks/clash-proxy.svg" width="44" align="left" alt="" /></a>
-      <a href="https://github.com/Phlegonlabs/clash-verge-setting/stargazers"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs/clash-verge-setting?style=flat-square&logo=github&color=E52B1A&labelColor=1F2630" alt="Stars" /></a>
-      <b><a href="https://github.com/Phlegonlabs/clash-verge-setting">clash-verge-setting</a></b><br />
-      Mihomo (Clash.Meta) config template that sends only AI services through a residential proxy.
-    </td>
-  </tr>
-</table>
+<img src="assets/marks/tessaron.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Tessaron](https://tessaron.xyz/)** · [API docs](https://docs.tessaron.xyz/api-docs?locale=en-US)<br>
+Query Hong Kong financial offers in JSON and track what changed between releases.
 
-[phlegonlabs.xyz](https://phlegonlabs.xyz) · [X](https://x.com/Jackyyyso) · [Threads](https://www.threads.net/@jackyyyso) · [YouTube](https://www.youtube.com/@jackyyyso) · [LinkedIn](https://linkedin.com/in/jackyyyso) · [hello@phlegonlabs.xyz](mailto:hello@phlegonlabs.xyz)
+<img src="assets/marks/baskon.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Baskon](https://baskon.app/en)**<br>
+See which prices and stock details AI shopping agents can read from your store.
+
+<img src="assets/marks/varsel.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Varsel](https://varsel.xyz/en/)**<br>
+Follow AI agent news and browse hands-on tool reviews in English and Traditional Chinese.
+
+<img src="assets/marks/privacy.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Site security and privacy](https://phlegonlabs.xyz/products/privacy-check/)**<br>
+Check security headers and see where your site sends data before the first click.
+
+## Developer tools
+
+<img src="assets/marks/audit.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Baskon Audit](https://github.com/Phlegonlabs/baskon-audit)**<br>
+Run storefront checks in CI and get evidence for each issue in your product markup.
+
+<img src="assets/marks/ppt-design.svg" align="absmiddle" width="24" alt="" />&nbsp; **[PPT Design](https://github.com/Phlegonlabs/Powerpoint-fancy-design)**<br>
+Turn Markdown into HTML slides, PNGs and PowerPoint decks with Claude Code or Codex.
+
+<img src="assets/marks/workers-manager.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Worker Manager](https://github.com/Phlegonlabs/worker-manager)** · [Download](https://github.com/Phlegonlabs/worker-manager/releases)<br>
+Switch Cloudflare Wrangler accounts from the Windows system tray. Currently in beta.
+
+<img src="assets/marks/clash-proxy.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Clash Verge settings](https://github.com/Phlegonlabs/clash-verge-setting)**<br>
+Route X and AI services through a proxy while keeping other traffic direct.
+
+## Inside the studio
+
+<img src="assets/marks/cadnel.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Cadnel](https://phlegonlabs.xyz/products/cadnel/)** · In development<br>
+Plan social posts across channels with one calendar and media library.
+
+<img src="assets/marks/keel.svg" align="absmiddle" width="24" alt="" />&nbsp; **[Keel](https://phlegonlabs.xyz/products/keel/)** · Internal tool<br>
+I use Keel to assign tasks to coding agents and check their work in separate workspaces.
+
+---
+
+[Studio](https://phlegonlabs.xyz/) · [All products](https://phlegonlabs.xyz/products/) · [產品一覽](https://phlegonlabs.xyz/zh-hant/products/) · [X](https://x.com/Jackyyyso) · [Threads](https://www.threads.net/@jackyyyso) · [YouTube](https://www.youtube.com/@jackyyyso) · [LinkedIn](https://linkedin.com/in/jackyyyso) · [hello@phlegonlabs.xyz](mailto:hello@phlegonlabs.xyz)

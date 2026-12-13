@@ -5,10 +5,4 @@
   <circle cx="9.5" cy="24" r="3" fill="#F7F8FA"/>
   <circle cx="38" cy="15" r="3" fill="#E52B1A"/>
   <circle cx="38" cy="33" r="3" fill="#38BDF8"/>
-  <circle r="2.6" fill="#FFFFFF">
-    <animateMotion dur="2.2s" repeatCount="indefinite" path="M9 24 H19 C23 24 24 15 29 15 H38"/>
-  </circle>
-  <circle r="2.2" fill="#7DD3FC">
-    <animateMotion dur="2.6s" begin="0.8s" repeatCount="indefinite" path="M9 24 H19 C23 24 24 33 29 33 H38"/>
-  </circle>
 </svg>
