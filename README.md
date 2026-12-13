@@ -93,17 +93,6 @@ I’m Jacky — I design, build and ship every product below on my own at **[Phl
   <tr>
     <td width="900">
       <p>
-        <a href="https://github.com/Phlegonlabs/worker-manager/releases"><img align="right" src="https://img.shields.io/github/v/release/Phlegonlabs/worker-manager?include_prereleases&style=flat-square&color=F48120&labelColor=14181F" alt="Latest release" /></a>
-        <a href="https://github.com/Phlegonlabs/worker-manager"><img src="assets/marks/workers-manager.svg" width="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<strong><a href="https://github.com/Phlegonlabs/worker-manager">Worker Manager</a></strong><br />
-        Switch Cloudflare Wrangler OAuth accounts from the Windows system tray. Currently in beta.
-      </p>
-      <code>Windows</code> &nbsp;·&nbsp; <a href="https://github.com/Phlegonlabs/worker-manager/releases">Download</a>
-    </td>
-  </tr>
-  <tr></tr>
-  <tr>
-    <td width="900">
-      <p>
         <a href="https://github.com/Phlegonlabs/clash-verge-setting"><img align="right" src="https://img.shields.io/github/stars/Phlegonlabs/clash-verge-setting?style=flat-square&logo=github&label=stars&color=E52B1A&labelColor=14181F" alt="GitHub stars" /></a>
         <a href="https://github.com/Phlegonlabs/clash-verge-setting"><img src="assets/marks/clash-proxy.svg" width="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<strong><a href="https://github.com/Phlegonlabs/clash-verge-setting">Clash Verge Settings</a></strong><br />
         Mihomo split-tunnel config routing X and AI services through a proxy while keeping other traffic direct.
