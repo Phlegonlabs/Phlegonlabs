@@ -8,16 +8,20 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
 
 
+def svg_files():
+    return (p for p in ASSETS.rglob("*") if p.suffix.lower() == ".svg" and p.is_file())
+
+
 class ProfileAssetsTests(unittest.TestCase):
     def test_readme_references_resolve_with_exact_case(self):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         paths = set(re.findall(r'assets/[^"\s<>)]*?\.svg', text, re.IGNORECASE))
         self.assertTrue(any(path.startswith("assets/marks/") for path in paths))
-        files = {p.relative_to(ROOT).as_posix() for p in ASSETS.rglob("*.svg")}
+        files = {p.relative_to(ROOT).as_posix() for p in svg_files()}
         self.assertFalse(paths - files, sorted(paths - files))
 
     def test_svg_geometry_and_paint_references(self):
-        for path in ASSETS.rglob("*.svg"):
+        for path in svg_files():
             with self.subTest(asset=path.name):
                 svg = ET.parse(path).getroot()
                 self.assertEqual(svg.tag, "{http://www.w3.org/2000/svg}svg")
@@ -29,7 +33,7 @@ class ProfileAssetsTests(unittest.TestCase):
                 self.assertFalse(refs - set(ids))
 
     def test_theme_variants_do_not_shift_layout(self):
-        pairs = {p.with_name(p.stem.rsplit("-", 1)[0]) for p in ASSETS.rglob("*.svg")
+        pairs = {p.with_name(p.stem.rsplit("-", 1)[0]) for p in svg_files()
                  if p.stem.endswith(("-dark", "-light"))}
         self.assertIn(ASSETS / "cover", pairs)
         for base in pairs:
