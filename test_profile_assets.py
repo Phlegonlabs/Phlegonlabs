@@ -11,7 +11,7 @@ ASSETS = ROOT / "assets"
 class ProfileAssetsTests(unittest.TestCase):
     def test_readme_references_resolve_with_exact_case(self):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
-        paths = set(re.findall(r'assets/[^"\s<>)]*?\.svg', text))
+        paths = set(re.findall(r'assets/[^"\s<>)]*?\.svg', text, re.IGNORECASE))
         self.assertTrue(any(path.startswith("assets/marks/") for path in paths))
         files = {p.relative_to(ROOT).as_posix() for p in ASSETS.rglob("*.svg")}
         self.assertFalse(paths - files, sorted(paths - files))
