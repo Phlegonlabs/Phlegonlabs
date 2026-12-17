@@ -33,11 +33,17 @@ class ProfileAssetsTests(unittest.TestCase):
                 self.assertFalse(refs - set(ids))
 
     def test_theme_variants_do_not_shift_layout(self):
-        pairs = {p.with_name(p.stem.rsplit("-", 1)[0]) for p in svg_files()
-                 if p.stem.endswith(("-dark", "-light"))}
+        pairs = {}
+        for path in svg_files():
+            stem, separator, theme = path.stem.rpartition("-")
+            if separator and theme in ("dark", "light"):
+                variants = pairs.setdefault(path.with_name(stem), {})
+                self.assertNotIn(theme, variants, path)
+                variants[theme] = path
         self.assertIn(ASSETS / "cover", pairs)
-        for base in pairs:
+        for base, variants in pairs.items():
             with self.subTest(asset=base.name):
-                dark, light = [ET.parse(base.with_name(f"{base.name}-{theme}.svg")).getroot()
-                               for theme in ("dark", "light")]
+                self.assertEqual(set(variants), {"dark", "light"})
+                dark = ET.parse(variants["dark"]).getroot()
+                light = ET.parse(variants["light"]).getroot()
                 self.assertEqual(dark.attrib["viewBox"], light.attrib["viewBox"])
